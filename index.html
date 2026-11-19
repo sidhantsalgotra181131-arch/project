@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coordinate surplus food donations, volunteers, pickups, and recipient organizations.">
+  <title>ShareBite — Food Donation Coordination</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ShareBite home"><span class="brand-mark">S</span> Share<span>Bite</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#how-it-works">How it works</a>
+      <a href="#donations">Available food</a>
+      <a href="#impact">Our impact</a>
+      <a class="nav-cta" href="#donate">Donate food <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> GOOD FOOD. GOOD PURPOSE.</p>
+        <h1>Make surplus food<br>someone’s <em>next meal.</em></h1>
+        <p class="hero-description">A simple way to connect restaurants, households and organizations with the people who need food most.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#donate">Donate surplus food <span>↗</span></a>
+          <a class="button button-quiet" href="#donations">Find available food <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="avatar-stack"><i>R</i><i>V</i><i>♡</i></span><span><strong>One community, less waste.</strong><br><small>Every contribution makes a difference.</small></span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=85" alt="Fresh vegetables and a nourishing meal on a table">
+        <div class="floating-card floating-top"><span class="float-icon">↗</span><span><strong>Food rescued</strong><small>Starts with you</small></span></div>
+        <div class="floating-card floating-bottom"><span class="mini-plate">♡</span><span><strong>Share more. Waste less.</strong><small>Food belongs on a plate.</small></span></div>
+        <div class="hero-sticker">NOURISH<br><span>YOUR</span><br>COMMUNITY</div>
+      </div>
+      <div class="hero-bottom-line"><span>01 / COMMUNITY-POWERED</span><span>BUILT FOR IMPACT <b>✳</b></span></div>
+    </section>
+
+    <section class="impact-strip" id="impact">
+      <div><span class="stat-number" id="foodStat">0</span><span class="stat-label">kg food listed</span></div>
+      <div><span class="stat-number" id="donorStat">0</span><span class="stat-label">community donors</span></div>
+      <div><span class="stat-number" id="pickupStat">0</span><span class="stat-label">pickups coordinated</span></div>
+      <p>Small actions.<br><strong>Meaningful change.</strong></p>
+    </section>
+
+    <section class="section how-section" id="how-it-works">
+      <div class="section-heading">
+        <div><p class="eyebrow">A BETTER WAY TO SHARE</p><h2>Good food finds<br><em>the right place.</em></h2></div>
+        <p class="section-intro">One central platform helps everyone stay connected—from the first food listing to the final pickup.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-num">01</span><div class="step-icon">♧</div><h3>List your surplus</h3><p>Donors add food details, quantity, pickup location and expiry time.</p><span class="step-arrow">↗</span></article>
+        <article class="step-card"><span class="step-num">02</span><div class="step-icon">⇄</div><h3>Coordinate a pickup</h3><p>Volunteers and recipients can see available donations and arrange collection.</p><span class="step-arrow">↗</span></article>
+        <article class="step-card"><span class="step-num">03</span><div class="step-icon">♡</div><h3>Share the good</h3><p>Track donation status and help good food reach people who need it.</p><span class="step-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="section listings-section" id="donations">
+      <div class="section-heading listings-heading">
+        <div><p class="eyebrow">READY TO BE SHARED</p><h2>Food looking for<br><em>a new home.</em></h2></div>
+        <button class="button button-outline" id="showAllBtn">View all listings <span>→</span></button>
+      </div>
+      <div class="filter-row">
+        <div class="filter-tabs" role="group" aria-label="Filter food listings">
+          <button class="filter-btn active" data-filter="all">All food</button>
+          <button class="filter-btn" data-filter="produce">Produce</button>
+          <button class="filter-btn" data-filter="meals">Prepared meals</button>
+          <button class="filter-btn" data-filter="bakery">Bakery</button>
+        </div>
+        <span class="listing-count" id="listingCount">3 listings</span>
+      </div>
+      <div class="listing-grid" id="listingGrid">
+        <article class="food-card" data-category="produce">
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=700&q=80" alt="Fresh vegetables in a bowl"><span class="food-tag">Produce</span><span class="expiry">Pickup today</span></div>
+          <div class="food-card-body"><div class="food-card-title"><h3>Fresh veggie boxes</h3><span class="quantity">12 kg</span></div><p class="donor">◉ Green Basket Market</p><p class="location">⌖ Community centre, Block A</p><div class="food-card-footer"><span class="status"><i></i> Available</span><button class="text-button claim-btn" data-food="Fresh veggie boxes">Request pickup ↗</button></div></div>
+        </article>
+        <article class="food-card" data-category="meals">
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" alt="Freshly prepared meal"><span class="food-tag">Prepared meals</span><span class="expiry">Pickup by 8 PM</span></div>
+          <div class="food-card-body"><div class="food-card-title"><h3>Fresh lunch portions</h3><span class="quantity">20 meals</span></div><p class="donor">◉ The Daily Table</p><p class="location">⌖ Market Road, Unit 4</p><div class="food-card-footer"><span class="status"><i></i> Available</span><button class="text-button claim-btn" data-food="Fresh lunch portions">Request pickup ↗</button></div></div>
+        </article>
+        <article class="food-card" data-category="bakery">
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Fresh bread loaves"><span class="food-tag">Bakery</span><span class="expiry">Pickup today</span></div>
+          <div class="food-card-body"><div class="food-card-title"><h3>Assorted bread loaves</h3><span class="quantity">18 pcs</span></div><p class="donor">◉ Sunrise Bakery</p><p class="location">⌖ College Street, Shop 8</p><div class="food-card-footer"><span class="status"><i></i> Available</span><button class="text-button claim-btn" data-food="Assorted bread loaves">Request pickup ↗</button></div></div>
+        </article>
+      </div>
+      <p class="demo-note">Demo listings for project presentation. Replace sample entries with verified local donations.</p>
+    </section>
+
+    <section class="donate-section" id="donate">
+      <div class="donate-copy"><p class="eyebrow">HAVE FOOD TO SHARE?</p><h2>Turn extra into<br><em>something good.</em></h2><p>Tell the community what you have. Add the details and help a volunteer coordinate the collection.</p><div class="donate-promise"><span>✳</span> Less waste, more care.</div></div>
+      <form class="donation-form" id="donationForm">
+        <div class="form-top"><h3>List a donation</h3><span>01 — DONOR FORM</span></div>
+        <label for="donorName">Your name / organization</label><input id="donorName" name="donorName" placeholder="e.g. Green Basket Market" required>
+        <div class="form-two"><div><label for="foodName">Food item</label><input id="foodName" name="foodName" placeholder="e.g. Fresh vegetables" required></div><div><label for="quantity">Quantity</label><input id="quantity" name="quantity" placeholder="e.g. 5 kg / 10 meals" required></div></div>
+        <div class="form-two"><div><label for="category">Food category</label><select id="category" name="category" required><option value="">Choose category</option><option value="produce">Produce</option><option value="meals">Prepared meals</option><option value="bakery">Bakery</option><option value="other">Other</option></select></div><div><label for="expiry">Safe pickup deadline</label><input id="expiry" name="expiry" type="datetime-local" required></div></div>
+        <label for="pickup">Pickup location</label><input id="pickup" name="pickup" placeholder="Street, area or landmark" required>
+        <label for="notes">Extra details <span class="optional">(optional)</span></label><textarea id="notes" name="notes" rows="2" placeholder="Storage notes, packaging, dietary details…"></textarea>
+        <button class="button button-primary form-submit" type="submit">Submit food listing <span>↗</span></button>
+        <p class="form-disclaimer">Please list only food that is safe to donate and share accurate expiry information.</p>
+        <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="section coordination-section">
+      <div><p class="eyebrow">EVERYONE IN ONE PLACE</p><h2>Less confusion.<br><em>More coordination.</em></h2></div>
+      <div class="coordination-points">
+        <p><span>✓</span><span><strong>Donor registration</strong><small>Keep food listings and donor details organized.</small></span></p>
+        <p><span>✓</span><span><strong>Volunteer assignment</strong><small>Coordinate collection and delivery responsibilities.</small></span></p>
+        <p><span>✓</span><span><strong>Recipient organizations</strong><small>Connect donations with local community groups.</small></span></p>
+        <p><span>✓</span><span><strong>Status and history</strong><small>Track each donation from listed to collected.</small></span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">S</span> Share<span>Bite</span></a><p>Good food deserves a good destination.</p><span>FOOD DONATION COORDINATION PLATFORM · 2026</span></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
